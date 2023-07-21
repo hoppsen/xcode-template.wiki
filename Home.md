@@ -1,1 +1,1 @@
-[Troubleshooting Guide](https://github.com/Propertyfinder/pf-ios/wiki/Troubleshooting-Guide)
+[Troubleshooting Guide](https://github.com/hoppsen/xcode-template/wiki/Troubleshooting-Guide)
