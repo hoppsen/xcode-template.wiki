@@ -1,1 +1,1 @@
-Welcome to the xcode-template wiki!
+[Troubleshooting Guide](https://github.com/Propertyfinder/pf-ios/wiki/Troubleshooting-Guide)
