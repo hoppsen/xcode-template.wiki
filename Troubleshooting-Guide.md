@@ -24,7 +24,7 @@
 1. Create a new SSH key
 
     ```sh
-    ssh-keygen -t ecdsa -f ~/.ssh/${USER}-GitHub -C ${USER}@propertyfinder.ae
+    ssh-keygen -t ecdsa -f ~/.ssh/${USER}-GitHub -C ${USER}@hoppsen.com
     ```
 
 2. Add this key to the SSH agent
